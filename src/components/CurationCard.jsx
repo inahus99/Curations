@@ -139,7 +139,6 @@ export default function CurationCard({
 
 /* -------------------- independent containers -------------------- */
 
-// New component for truncated and highlighted code
 function CodeContent({ code, language }) {
   const LINES_TO_SHOW = 5;
   const codeLines = code.split('\n');
@@ -167,7 +166,6 @@ function CodeContent({ code, language }) {
   );
 }
 
-// Reusable image component for consistency
 function ImageContent({ src, title }) {
   const [imgError, setImgError] = useState(false);
 
@@ -205,7 +203,7 @@ function ImageContent({ src, title }) {
   );
 }
 
-// Existing NoteContent for consistency
+
 function NoteContent({ text }) {
   return (
     <div className="p-5 flex-grow">
@@ -225,7 +223,6 @@ function NoteContent({ text }) {
   );
 }
 
-// Existing SafeImg component, now internal to the main component
 const SafeImg = ({ src, alt, className, setError }) => (
     <img
       src={src}
